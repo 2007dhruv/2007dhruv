@@ -1,141 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060913"/>
-      <stop offset="50%" stop-color="#0d1528"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#06b6d4">
-        <animate attributeName="stop-color" values="#06b6d4;#3b82f6;#8b5cf6;#06b6d4" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#3b82f6">
-        <animate attributeName="stop-color" values="#3b82f6;#8b5cf6;#06b6d4;#3b82f6" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#8b5cf6">
-        <animate attributeName="stop-color" values="#8b5cf6;#06b6d4;#3b82f6;#8b5cf6" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="45%" stop-color="#38bdf8"/>
-      <stop offset="75%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
-      <animate attributeName="x1" values="-50%;100%;-50%" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="50%;200%;50%" dur="10s" repeatCount="indefinite"/>
-    </linearGradient>
-
-    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.45"/>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.65"/>
     </pattern>
-
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="296" rx="20"/>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="1198" height="278" rx="14"/>
     </clipPath>
   </defs>
 
-  <!-- Main Card Background -->
-  <rect x="2" y="2" width="1196" height="296" rx="20" fill="url(#bgGrad)"/>
+  <!-- Matte GitHub Dark Card -->
+  <rect x="1" y="1" width="1198" height="278" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Subtle Grid -->
-    <rect x="0" y="0" width="1200" height="300" fill="url(#grid)"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Architectural Dot Matrix -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#dotGrid)"/>
 
-    <!-- Animated Aurora Orbs -->
-    <circle cx="240" cy="80" r="220" fill="url(#orbCyan)">
-      <animate attributeName="cx" values="240;320;240" dur="12s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="80;130;80" dur="12s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="960" cy="220" r="240" fill="url(#orbViolet)">
-      <animate attributeName="cx" values="960;870;960" dur="14s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="220;160;220" dur="14s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Animated Constellation Particles -->
-    <circle cx="130" cy="70" r="2" fill="#38bdf8" opacity="0.6">
-      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.2s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="70;60;70" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="290" cy="230" r="1.8" fill="#818cf8" opacity="0.5">
-      <animate attributeName="opacity" values="0.15;0.85;0.15" dur="4.1s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="230;218;230" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="910" cy="68" r="2.2" fill="#22d3ee" opacity="0.7">
-      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.6s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="68;80;68" dur="5.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1065" cy="215" r="2" fill="#a78bfa" opacity="0.6">
-      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.4s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="215;200;215" dur="6.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="180" cy="180" r="1.5" fill="#f8fafc" opacity="0.4">
-      <animate attributeName="opacity" values="0.1;0.7;0.1" dur="2.9s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1010" cy="135" r="1.5" fill="#f8fafc" opacity="0.4">
-      <animate attributeName="opacity" values="0.1;0.7;0.1" dur="3.5s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Subtle Animated Wave Ribbon at Bottom -->
-    <path d="M0 265 Q 300 235, 600 265 T 1200 265 L 1200 300 L 0 300 Z" fill="#06b6d4" fill-opacity="0.07">
-      <animate attributeName="d"
-        values="M0 265 Q 300 235, 600 265 T 1200 265 L 1200 300 L 0 300 Z;
-                M0 255 Q 300 285, 600 255 T 1200 255 L 1200 300 L 0 300 Z;
-                M0 265 Q 300 235, 600 265 T 1200 265 L 1200 300 L 0 300 Z"
-        dur="8s" repeatCount="indefinite"/>
-    </path>
-    <path d="M0 278 Q 300 295, 600 275 T 1200 278 L 1200 300 L 0 300 Z" fill="#6366f1" fill-opacity="0.09">
-      <animate attributeName="d"
-        values="M0 278 Q 300 295, 600 275 T 1200 278 L 1200 300 L 0 300 Z;
-                M0 272 Q 300 252, 600 282 T 1200 272 L 1200 300 L 0 300 Z;
-                M0 278 Q 300 295, 600 275 T 1200 278 L 1200 300 L 0 300 Z"
-        dur="6s" repeatCount="indefinite"/>
-    </path>
+    <!-- Subtle Top Hairline Accent -->
+    <rect x="0" y="0" width="1200" height="3" fill="#21262d"/>
+    <rect x="-260" y="0" width="260" height="3" fill="#3fb950">
+      <animate attributeName="x" values="-260;1200" dur="5s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
-  <!-- Animated Glowing Border -->
-  <rect x="2" y="2" width="1196" height="296" rx="20" stroke="url(#borderGrad)" stroke-width="2.5" fill="none"/>
-
-  <!-- Status Pill -->
-  <g transform="translate(435, 52)">
-    <rect x="0" y="0" width="330" height="32" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
-    <circle cx="22" cy="16" r="4.5" fill="#22c55e">
-      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="4;5.5;4" dur="1.8s" repeatCount="indefinite"/>
+  <!-- Left Column: Editorial Identity -->
+  <g transform="translate(56, 48)">
+    <!-- Status Badge -->
+    <rect x="0" y="0" width="212" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="176" y="20.5" text-anchor="middle" fill="#cbd5e1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4">
-      BUILDING &amp; LEARNING EVERYDAY
+    <text x="28" y="18.5" fill="#c9d1d9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">
+      OPEN TO COLLABORATE
+    </text>
+
+    <!-- Main Name -->
+    <text x="0" y="92" fill="#f0f6fc" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">
+      Dhruv Gohel
+    </text>
+
+    <!-- Role Line -->
+    <text x="0" y="132" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="500">
+      <tspan fill="#3fb950">Full-Stack Developer</tspan>
+      <tspan fill="#484f58">  /  </tspan>
+      <tspan fill="#f0f6fc">MSc DC Student</tspan>
+      <tspan fill="#484f58">  /  </tspan>
+      <tspan fill="#d29922">AI &amp; ML</tspan>
+    </text>
+
+    <!-- Subtle Animated Activity Bar -->
+    <g transform="translate(0, 162)">
+      <text x="0" y="12" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+        git:(<tspan fill="#3fb950">main</tspan>)
+      </text>
+      <rect x="86" y="4" width="180" height="8" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <rect x="88" y="6" width="48" height="4" rx="2" fill="#3fb950">
+        <animate attributeName="x" values="88;216;88" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Right Column: Spec / Bento Card -->
+  <g transform="translate(760, 42)">
+    <rect x="0" y="0" width="384" height="196" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <line x1="0" y1="36" x2="384" y2="36" stroke="#30363d" stroke-width="1"/>
+    <text x="16" y="23" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+      profile.config.ts
+    </text>
+    <circle cx="358" cy="18" r="4" fill="#d29922">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="18" y="64" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">
+      <tspan fill="#ff7b72">const</tspan> <tspan fill="#79c0ff">developer</tspan> <tspan fill="#e6edf3">=</tspan> <tspan fill="#e6edf3">{</tspan>
+    </text>
+    <text x="34" y="90" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">
+      <tspan fill="#8b949e">name:</tspan> <tspan fill="#a5d6ff">"Dhruv Gohel"</tspan>,
+    </text>
+    <text x="34" y="114" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">
+      <tspan fill="#8b949e">degree:</tspan> <tspan fill="#a5d6ff">"MSc DC · Sem 1"</tspan>,
+    </text>
+    <text x="34" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">
+      <tspan fill="#8b949e">stack:</tspan> [<tspan fill="#7ee787">"Laravel"</tspan>, <tspan fill="#7ee787">"React"</tspan>, <tspan fill="#7ee787">"Python"</tspan>],
+    </text>
+    <text x="34" y="162" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">
+      <tspan fill="#8b949e">goal:</tspan> <tspan fill="#ffa657">"Build reliable software"</tspan>
+    </text>
+    <text x="18" y="184" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">
+      };
     </text>
   </g>
-
-  <!-- Main Name Title -->
-  <text x="600" y="158" text-anchor="middle" fill="url(#titleGrad)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="2">
-    Dhruv Gohel
-  </text>
-
-  <!-- Subtitle -->
-  <text x="600" y="202" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="500" letter-spacing="0.5">
-    <tspan fill="#38bdf8">Full-Stack Developer</tspan>
-    <tspan fill="#475569">  •  </tspan>
-    <tspan fill="#a5b4fc">AI / ML Explorer</tspan>
-    <tspan fill="#475569">  •  </tspan>
-    <tspan fill="#67e8f9">MSc DC Student</tspan>
-  </text>
-
-  <!-- Animated Accent Underline -->
-  <rect x="460" y="224" width="280" height="3" rx="1.5" fill="#1e293b"/>
-  <rect x="460" y="224" width="90" height="3" rx="1.5" fill="#38bdf8">
-    <animate attributeName="x" values="460;650;460" dur="4s" repeatCount="indefinite"/>
-  </rect>
 </svg>

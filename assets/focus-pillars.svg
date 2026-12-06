@@ -1,89 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" fill="none" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-  <defs>
-    <linearGradient id="c1Grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#06b6d4"/>
-      <stop offset="100%" stop-color="#3b82f6"/>
-    </linearGradient>
-    <linearGradient id="c2Grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#8b5cf6"/>
-    </linearGradient>
-    <linearGradient id="c3Grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#ec4899"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Card 1: DSA & CS Fundamentals -->
-  <g transform="translate(10, 10)">
-    <rect x="0" y="0" width="310" height="180" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
-    <rect x="0" y="0" width="310" height="180" rx="16" stroke="url(#c1Grad)" stroke-width="1.8" opacity="0.55">
-      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4s" repeatCount="indefinite"/>
-    </rect>
-    <!-- Icon Badge -->
-    <rect x="22" y="22" width="42" height="42" rx="10" fill="#0e2a38"/>
-    <path d="M35 43 L41 37 L47 43 L41 49 Z M43 35 L49 41" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="282" cy="34" r="4" fill="#38bdf8">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" fill="none" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <!-- Card 1 -->
+  <g transform="translate(8, 8)">
+    <rect x="0" y="0" width="314" height="174" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="0" y="0" width="314" height="3" rx="1.5" fill="#3fb950" opacity="0.8"/>
+    <text x="22" y="34" fill="#3fb950" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="700">01 // FUNDAMENTALS</text>
+    <circle cx="286" cy="30" r="3.5" fill="#3fb950">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-
-    <text x="22" y="92" fill="#f8fafc" font-size="17" font-weight="700">DSA &amp; Problem Solving</text>
-    <text x="22" y="116" fill="#94a3b8" font-size="13">Data Structures, Algorithms &amp;</text>
-    <text x="22" y="135" fill="#94a3b8" font-size="13">Core CS Fundamentals</text>
-
-    <!-- Animated Progress Track -->
-    <rect x="22" y="156" width="266" height="5" rx="2.5" fill="#1e293b"/>
-    <rect x="22" y="156" width="120" height="5" rx="2.5" fill="url(#c1Grad)">
-      <animate attributeName="width" values="90;220;90" dur="5s" repeatCount="indefinite"/>
+    <text x="22" y="74" fill="#f0f6fc" font-size="17" font-weight="700">DSA &amp; Problem Solving</text>
+    <text x="22" y="100" fill="#8b949e" font-size="13">Data Structures, Algorithms &amp;</text>
+    <text x="22" y="120" fill="#8b949e" font-size="13">Core Computer Science</text>
+    <rect x="22" y="144" width="270" height="4" rx="2" fill="#21262d"/>
+    <rect x="22" y="144" width="110" height="4" rx="2" fill="#3fb950">
+      <animate attributeName="width" values="95;215;95" dur="5.2s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <!-- Card 2: Full-Stack & Databases -->
-  <g transform="translate(345, 10)">
-    <rect x="0" y="0" width="310" height="180" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
-    <rect x="0" y="0" width="310" height="180" rx="16" stroke="url(#c2Grad)" stroke-width="1.8" opacity="0.55">
-      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4s" begin="1.3s" repeatCount="indefinite"/>
-    </rect>
-    <!-- Icon Badge -->
-    <rect x="22" y="22" width="42" height="42" rx="10" fill="#172554"/>
-    <path d="M34 38 L29 43 L34 48 M52 38 L57 43 L52 48 M45 35 L41 51" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="282" cy="34" r="4" fill="#818cf8">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+  <!-- Card 2 -->
+  <g transform="translate(343, 8)">
+    <rect x="0" y="0" width="314" height="174" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="0" y="0" width="314" height="3" rx="1.5" fill="#d29922" opacity="0.85"/>
+    <text x="22" y="34" fill="#d29922" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="700">02 // ENGINEERING</text>
+    <circle cx="286" cy="30" r="3.5" fill="#d29922">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
     </circle>
-
-    <text x="22" y="92" fill="#f8fafc" font-size="17" font-weight="700">Full-Stack &amp; SQL</text>
-    <text x="22" y="116" fill="#94a3b8" font-size="13">Laravel, React, Node.js, REST</text>
-    <text x="22" y="135" fill="#94a3b8" font-size="13">APIs &amp; Database Design</text>
-
-    <!-- Animated Progress Track -->
-    <rect x="22" y="156" width="266" height="5" rx="2.5" fill="#1e293b"/>
-    <rect x="22" y="156" width="150" height="5" rx="2.5" fill="url(#c2Grad)">
-      <animate attributeName="width" values="110;240;110" dur="5.5s" repeatCount="indefinite"/>
+    <text x="22" y="74" fill="#f0f6fc" font-size="17" font-weight="700">Full-Stack &amp; SQL</text>
+    <text x="22" y="100" fill="#8b949e" font-size="13">Laravel, React, Node.js, REST</text>
+    <text x="22" y="120" fill="#8b949e" font-size="13">APIs &amp; Database Design</text>
+    <rect x="22" y="144" width="270" height="4" rx="2" fill="#21262d"/>
+    <rect x="22" y="144" width="140" height="4" rx="2" fill="#d29922">
+      <animate attributeName="width" values="110;240;110" dur="5.8s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <!-- Card 3: AI/ML & Clean Architecture -->
-  <g transform="translate(680, 10)">
-    <rect x="0" y="0" width="310" height="180" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
-    <rect x="0" y="0" width="310" height="180" rx="16" stroke="url(#c3Grad)" stroke-width="1.8" opacity="0.55">
-      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="4s" begin="2.6s" repeatCount="indefinite"/>
-    </rect>
-    <!-- Icon Badge -->
-    <rect x="22" y="22" width="42" height="42" rx="10" fill="#2e1065"/>
-    <circle cx="43" cy="43" r="8" stroke="#c084fc" stroke-width="2"/>
-    <circle cx="43" cy="43" r="2.5" fill="#c084fc"/>
-    <circle cx="282" cy="34" r="4" fill="#c084fc">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="1.4s" repeatCount="indefinite"/>
+  <!-- Card 3 -->
+  <g transform="translate(678, 8)">
+    <rect x="0" y="0" width="314" height="174" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="0" y="0" width="314" height="3" rx="1.5" fill="#79c0ff" opacity="0.85"/>
+    <text x="22" y="34" fill="#79c0ff" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="700">03 // SYSTEMS &amp; AI</text>
+    <circle cx="286" cy="30" r="3.5" fill="#79c0ff">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
     </circle>
-
-    <text x="22" y="92" fill="#f8fafc" font-size="17" font-weight="700">AI / ML &amp; Architecture</text>
-    <text x="22" y="116" fill="#94a3b8" font-size="13">Python Models, Testing, Git</text>
-    <text x="22" y="135" fill="#94a3b8" font-size="13">Workflows &amp; Deployment</text>
-
-    <!-- Animated Progress Track -->
-    <rect x="22" y="156" width="266" height="5" rx="2.5" fill="#1e293b"/>
-    <rect x="22" y="156" width="130" height="5" rx="2.5" fill="url(#c3Grad)">
-      <animate attributeName="width" values="100;230;100" dur="4.8s" repeatCount="indefinite"/>
+    <text x="22" y="74" fill="#f0f6fc" font-size="17" font-weight="700">AI / ML &amp; Architecture</text>
+    <text x="22" y="100" fill="#8b949e" font-size="13">Python Models, Testing, Git</text>
+    <text x="22" y="120" fill="#8b949e" font-size="13">Workflows &amp; Deployment</text>
+    <rect x="22" y="144" width="270" height="4" rx="2" fill="#21262d"/>
+    <rect x="22" y="144" width="120" height="4" rx="2" fill="#79c0ff">
+      <animate attributeName="width" values="100;225;100" dur="4.9s" repeatCount="indefinite"/>
     </rect>
   </g>
 </svg>

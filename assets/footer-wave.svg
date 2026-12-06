@@ -1,48 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" fill="none">
   <defs>
-    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060913"/>
-      <stop offset="50%" stop-color="#0d1528"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.35"/>
-    </linearGradient>
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.25"/>
-    </linearGradient>
-    <clipPath id="footerClip">
-      <rect x="2" y="2" width="1196" height="146" rx="18"/>
-    </clipPath>
+    <pattern id="footerDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#30363d" opacity="0.55"/>
+    </pattern>
   </defs>
 
-  <rect x="2" y="2" width="1196" height="146" rx="18" fill="url(#footerBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="118" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="118" rx="12" fill="url(#footerDots)"/>
 
-  <g clip-path="url(#footerClip)">
-    <path d="M0 95 Q 300 60, 600 95 T 1200 95 L 1200 150 L 0 150 Z" fill="url(#waveGrad1)">
-      <animate attributeName="d"
-        values="M0 95 Q 300 60, 600 95 T 1200 95 L 1200 150 L 0 150 Z;
-                M0 85 Q 300 120, 600 85 T 1200 85 L 1200 150 L 0 150 Z;
-                M0 95 Q 300 60, 600 95 T 1200 95 L 1200 150 L 0 150 Z"
-        dur="7s" repeatCount="indefinite"/>
-    </path>
-    <path d="M0 110 Q 300 135, 600 105 T 1200 110 L 1200 150 L 0 150 Z" fill="url(#waveGrad2)">
-      <animate attributeName="d"
-        values="M0 110 Q 300 135, 600 105 T 1200 110 L 1200 150 L 0 150 Z;
-                M0 100 Q 300 75, 600 115 T 1200 100 L 1200 150 L 0 150 Z;
-                M0 110 Q 300 135, 600 105 T 1200 110 L 1200 150 L 0 150 Z"
-        dur="9s" repeatCount="indefinite"/>
-    </path>
-  </g>
+  <!-- Subtle Bottom Traveling Emerald Line -->
+  <rect x="40" y="116" width="1120" height="2" rx="1" fill="#21262d"/>
+  <rect x="40" y="116" width="180" height="2" rx="1" fill="#3fb950">
+    <animate attributeName="x" values="40;980;40" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
 
-  <text x="600" y="62" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="0.6">
+  <text x="600" y="52" text-anchor="middle" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">
     “Learn consistently. Build thoughtfully. Improve every day.”
   </text>
-  <text x="600" y="90" text-anchor="middle" fill="#64748b" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.2">
+  <text x="600" y="82" text-anchor="middle" fill="#8b949e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.4">
     DHRUV GOHEL  •  GITHUB.COM/2007DHRUV
   </text>
 </svg>

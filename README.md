@@ -46,7 +46,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<h2>🚀 All GitHub Projects (8/8)</h2>
+<h2>🚀 All GitHub Projects </h2>
 
 </div>
 

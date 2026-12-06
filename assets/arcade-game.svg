@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" fill="none" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <clipPath id="screenClip">
+      <rect x="16" y="48" width="868" height="206" rx="8"/>
+    </clipPath>
+    <pattern id="crtLines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="1" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <!-- Arcade Cabinet Frame -->
+  <rect x="1" y="1" width="898" height="268" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Top HUD Bar -->
+  <circle cx="24" cy="24" r="5" fill="#f85149"/>
+  <circle cx="42" cy="24" r="5" fill="#d29922"/>
+  <circle cx="60" cy="24" r="5" fill="#3fb950"/>
+  <text x="82" y="29" fill="#f0f6fc" font-size="13" font-weight="700" letter-spacing="1">ARCADE // BUG_BREAKER.EXE</text>
+
+  <!-- Animated Score HUD -->
+  <text x="580" y="29" fill="#8b949e" font-size="12.5" font-weight="600">SCORE:</text>
+  <g>
+    <text x="636" y="29" fill="#3fb950" font-size="13" font-weight="700">0120
+      <animate attributeName="opacity" values="1;1;0;0;0;0;0;0" keyTimes="0;0.19;0.2;0.39;0.59;0.79;0.99;1" dur="8s" repeatCount="indefinite"/>
+    </text>
+    <text x="636" y="29" fill="#3fb950" font-size="13" font-weight="700" opacity="0">0340
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;0.19;0.2;0.39;0.59;0.79;0.99;1" dur="8s" repeatCount="indefinite"/>
+    </text>
+    <text x="636" y="29" fill="#3fb950" font-size="13" font-weight="700" opacity="0">0680
+      <animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;0.19;0.39;0.4;0.59;0.79;0.99;1" dur="8s" repeatCount="indefinite"/>
+    </text>
+    <text x="636" y="29" fill="#d29922" font-size="13" font-weight="700" opacity="0">0990 ★
+      <animate attributeName="opacity" values="0;0;0;0;0;0;1;1" keyTimes="0;0.19;0.39;0.59;0.6;0.79;0.99;1" dur="8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <text x="740" y="29" fill="#8b949e" font-size="12.5" font-weight="600">LIVES:</text>
+  <text x="796" y="29" fill="#f85149" font-size="13">♥ ♥ ♥</text>
+
+  <!-- Game Screen -->
+  <rect x="16" y="48" width="868" height="206" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <g clip-path="url(#screenClip)">
+    <!-- Row 1 Bricks (Bug Blocks) -->
+    <g>
+      <rect x="48" y="66" width="94" height="22" rx="4" fill="#21262d" stroke="#f85149" stroke-width="1.2"/>
+      <text x="95" y="81" text-anchor="middle" fill="#f85149" font-size="11" font-weight="700">404</text>
+
+      <rect x="154" y="66" width="94" height="22" rx="4" fill="#21262d" stroke="#d29922" stroke-width="1.2">
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.32;0.35;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="201" y="81" text-anchor="middle" fill="#d29922" font-size="11" font-weight="700">NaN
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.32;0.35;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </text>
+
+      <rect x="260" y="66" width="94" height="22" rx="4" fill="#21262d" stroke="#3fb950" stroke-width="1.2"/>
+      <text x="307" y="81" text-anchor="middle" fill="#3fb950" font-size="11" font-weight="700">BUG</text>
+
+      <rect x="366" y="66" width="94" height="22" rx="4" fill="#21262d" stroke="#79c0ff" stroke-width="1.2">
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.58;0.61;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="413" y="81" text-anchor="middle" fill="#79c0ff" font-size="11" font-weight="700">NULL
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.58;0.61;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </text>
+
+      <rect x="472" y="66" width="94" height="22" rx="4" fill="#21262d" stroke="#f85149" stroke-width="1.2"/>
+      <text x="519" y="81" text-anchor="middle" fill="#f85149" font-size="11" font-weight="700">CORS</text>
+
+      <rect x="578" y="66" width="94" height="22" rx="4" fill="#21262d" stroke="#d29922" stroke-width="1.2">
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.78;0.81;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="625" y="81" text-anchor="middle" fill="#d29922" font-size="11" font-weight="700">500
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.78;0.81;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </text>
+
+      <rect x="684" y="66" width="94" height="22" rx="4" fill="#21262d" stroke="#3fb950" stroke-width="1.2"/>
+      <text x="731" y="81" text-anchor="middle" fill="#3fb950" font-size="11" font-weight="700">TYPE</text>
+
+      <rect x="790" y="66" width="66" height="22" rx="4" fill="#21262d" stroke="#79c0ff" stroke-width="1.2"/>
+      <text x="823" y="81" text-anchor="middle" fill="#79c0ff" font-size="11" font-weight="700">ERR</text>
+    </g>
+
+    <!-- Row 2 Bricks -->
+    <g>
+      <rect x="48" y="96" width="94" height="22" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="95" y="111" text-anchor="middle" fill="#8b949e" font-size="10.5">FIX()</text>
+
+      <rect x="154" y="96" width="94" height="22" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="201" y="111" text-anchor="middle" fill="#8b949e" font-size="10.5">TEST()</text>
+
+      <rect x="260" y="96" width="94" height="22" rx="4" fill="#161b22" stroke="#3fb950" stroke-width="1.2">
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.15;0.18;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="307" y="111" text-anchor="middle" fill="#3fb950" font-size="10.5" font-weight="700">BUILD
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.15;0.18;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </text>
+
+      <rect x="366" y="96" width="94" height="22" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="413" y="111" text-anchor="middle" fill="#8b949e" font-size="10.5">PUSH()</text>
+
+      <rect x="472" y="96" width="94" height="22" rx="4" fill="#161b22" stroke="#d29922" stroke-width="1.2">
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.45;0.48;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="519" y="111" text-anchor="middle" fill="#d29922" font-size="10.5" font-weight="700">SHIP
+        <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.45;0.48;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </text>
+
+      <rect x="578" y="96" width="94" height="22" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="625" y="111" text-anchor="middle" fill="#8b949e" font-size="10.5">DEPLOY</text>
+
+      <rect x="684" y="96" width="94" height="22" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="731" y="111" text-anchor="middle" fill="#8b949e" font-size="10.5">SCALE</text>
+
+      <rect x="790" y="96" width="66" height="22" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="823" y="111" text-anchor="middle" fill="#8b949e" font-size="10.5">LIVE</text>
+    </g>
+
+    <!-- Bouncing Ball -->
+    <circle cx="450" cy="218" r="6" fill="#3fb950">
+      <animate attributeName="cx" values="450;307;201;519;413;625;450" keyTimes="0;0.16;0.33;0.46;0.60;0.79;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="218;124;94;124;94;94;218" keyTimes="0;0.16;0.33;0.46;0.60;0.79;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Moving Paddle -->
+    <rect x="390" y="232" width="120" height="10" rx="5" fill="#f0f6fc">
+      <animate attributeName="x" values="390;247;141;459;353;565;390" keyTimes="0;0.16;0.33;0.46;0.60;0.79;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="408" y="234" width="84" height="6" rx="3" fill="#3fb950">
+      <animate attributeName="x" values="408;265;159;477;371;583;408" keyTimes="0;0.16;0.33;0.46;0.60;0.79;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtle CRT Scanlines -->
+    <rect x="16" y="48" width="868" height="206" fill="url(#crtLines)"/>
+  </g>
+</svg>

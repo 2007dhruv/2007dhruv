@@ -12,7 +12,7 @@
     </clipPath>
     <clipPath id="cmd3">
       <rect x="32" y="196" height="26" width="0">
-        <animate attributeName="width" values="0;0;300;300;0" keyTimes="0;0.31;0.41;0.94;1" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;340;340;0" keyTimes="0;0.31;0.41;0.94;1" dur="14s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
   </defs>
@@ -34,26 +34,26 @@
   <text clip-path="url(#cmd1)" x="32" y="88" font-size="15.5" fill="#e6edf3">
     <tspan fill="#3fb950">➜</tspan> <tspan fill="#79c0ff">~</tspan> whoami
   </text>
-  <text x="52" y="114" font-size="15" fill="#ffa657" opacity="0">
-    Dhruv Gohel  —  Full-Stack Developer | MSc DC (Semester 1)
+  <text x="52" y="114" font-size="14.5" fill="#ffa657" opacity="0">
+    Dhruv Gohel — Full-Stack Developer | MSc DC (Semester 1)
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.11;0.13;0.94;1" dur="14s" repeatCount="indefinite"/>
   </text>
 
   <!-- Line 2 -->
   <text clip-path="url(#cmd2)" x="32" y="152" font-size="15.5" fill="#e6edf3">
-    <tspan fill="#3fb950">➜</tspan> <tspan fill="#79c0ff">~</tspan> cat focus.json
+    <tspan fill="#3fb950">➜</tspan> <tspan fill="#79c0ff">~</tspan> ls ~/repositories
   </text>
-  <text x="52" y="178" font-size="15" fill="#7ee787" opacity="0">
-    { "build": ["Web Apps", "AI/ML"], "craft": "Clean Code &amp; DSA" }
+  <text x="52" y="178" font-size="14" fill="#7ee787" opacity="0">
+    vehicle-counter/  pastIQ/  portfolio-3d/  DG-Billing/  quotation-app/
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.27;0.94;1" dur="14s" repeatCount="indefinite"/>
   </text>
 
   <!-- Line 3 -->
   <text clip-path="url(#cmd3)" x="32" y="216" font-size="15.5" fill="#e6edf3">
-    <tspan fill="#3fb950">➜</tspan> <tspan fill="#79c0ff">~</tspan> git log -1 --oneline
+    <tspan fill="#3fb950">➜</tspan> <tspan fill="#79c0ff">~</tspan> cat focus.json
   </text>
-  <text x="52" y="242" font-size="15" fill="#a5d6ff" opacity="0">
-    feat: creating reliable, useful applications step by step
+  <text x="52" y="242" font-size="14.5" fill="#a5d6ff" opacity="0">
+    { "cv_ai": ["YOLO", "ANPR"], "web": ["Laravel", "React", "TS"] }
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42;0.44;0.94;1" dur="14s" repeatCount="indefinite"/>
   </text>
 

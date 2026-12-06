@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/2007dhruv">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=720&height=44&lines=Hi%2C+I'm+Dhruv+Gohel+%F0%9F%91%8B;MSc+DC+Student+%7C+Semester+1+%F0%9F%8E%93;Building+useful+web+applications+%F0%9F%9A%80;Exploring+AI%2FML+%26+Software+Engineering+%F0%9F%A4%96;Learn+consistently.+Build+thoughtfully." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=850&color=3FB950&center=true&vCenter=true&width=760&height=44&lines=Hi%2C+I'm+Dhruv+Gohel+%F0%9F%91%8B;MSc+DC+Student+%7C+Full-Stack+%26+AI%2FCV+Builder;8%2B+Public+Projects+on+GitHub+%F0%9F%9A%80;Computer+Vision+%E2%80%A2+Laravel+%E2%80%A2+React+%E2%80%A2+TypeScript;Scroll+down+to+play+the+Arcade+Game+%F0%9F%95%B9%EF%B8%8F" alt="Animated introduction" />
 </a>
 
 <p>
@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161b22" alt="LinkedIn" />
   </a>
   <a href="https://github.com/2007dhruv?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Repositories-238636?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Explore repositories" />
+    <img src="https://img.shields.io/badge/Repositories-8%2B%20Live-238636?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Repositories" />
   </a>
 </p>
 
@@ -29,10 +29,10 @@
 <br />
 
 - 🎓 Currently pursuing **MSc DC — Semester 1**
-- 💻 Passionate about **Full-Stack Development**, **AI/ML**, and **Software Engineering**
-- 🧩 Practising problem-solving and strengthening my **Computer Science fundamentals**
-- 🛠️ Learning by building real-world projects and refining them step by step
-- 🎯 Goal: create **reliable, useful applications** and grow as a software developer
+- 💻 Building across **Full-Stack Web**, **Computer Vision / AI**, and **Business SaaS Tools**
+- 🧩 Practising **Data Structures, Algorithms**, and clean software architecture
+- 🛠️ Learning by shipping real projects — from **3D portfolios** to **vehicle & license-plate detection**
+- 🎯 Goal: build **fast, reliable, practical software** and level up every single day
 
 <div align="center">
 
@@ -41,57 +41,149 @@
 <h2>🧰 Tech Stack</h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,python,react,nodejs,express,mysql,mongodb,git,github,vscode&perline=7&theme=dark" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,python,react,nodejs,express,mysql,mongodb,git,github,vscode&perline=8&theme=dark" alt="Technology icons" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<h2>🚀 Featured Projects</h2>
+<h2>🚀 All GitHub Projects (8/8)</h2>
 
 </div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 PlantGrowth AI</h3>
-      <p>An AI-focused project exploring plant analysis and model-powered predictions.</p>
+      <h3>🚗 Vehicle Counter</h3>
+      <p>Real-time vehicle detection and traffic counting pipeline built with Computer Vision.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/AI%2FML-2ea043?style=flat-square" alt="AI/ML" />
+        <img src="https://img.shields.io/badge/Computer%20Vision-2ea043?style=flat-square" alt="Computer Vision" />
       </p>
-      <p><a href="https://github.com/2007dhruv/plantGrowth-Ai"><b>View repository →</b></a></p>
+      <p><a href="https://github.com/2007dhruv/vehicle-counter"><b>View repository →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📁 File Management System</h3>
-      <p>A Laravel project built to organize, secure, and manage file workflows cleanly.</p>
+      <h3>🪪 Car Number Plate Detection</h3>
+      <p>Automatic number plate recognition (ANPR) notebook for detecting &amp; reading vehicle plates.</p>
       <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+        <img src="https://img.shields.io/badge/AI%20%2F%20OCR-d29922?style=flat-square" alt="AI/OCR" />
       </p>
-      <p><a href="https://github.com/2007dhruv/file-system"><b>View repository →</b></a></p>
+      <p><a href="https://github.com/2007dhruv/CarNumberPlat-detection"><b>View repository →</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧾 Quotation App</h3>
-      <p>A business-oriented web application for streamlined quotation management and tracking.</p>
+      <h3>🌐 3D Developer Portfolio</h3>
+      <p>Interactive 3D web portfolio showcasing projects, animations, and modern frontend craft.</p>
       <p>
-        <img src="https://img.shields.io/badge/Full--Stack-238636?style=flat-square" alt="Full-Stack" />
-        <img src="https://img.shields.io/badge/Web%20App-161b22?style=flat-square" alt="Web App" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/3D%20Web-238636?style=flat-square" alt="3D Web" />
+      </p>
+      <p><a href="https://github.com/2007dhruv/portfolio-3d"><b>View repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ PastIQ</h3>
+      <p>Intelligent Heritage Exploration Platform — blending history discovery with modern web tech.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/github/stars/2007dhruv/pastIQ?style=flat-square&color=d29922" alt="Stars" />
+      </p>
+      <p><a href="https://github.com/2007dhruv/pastIQ"><b>View repository →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💳 DG-Billing</h3>
+      <p>Fast billing and invoice management web application designed for everyday business workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/github/stars/2007dhruv/DG-Billing?style=flat-square&color=d29922" alt="Stars" />
+      </p>
+      <p><a href="https://github.com/2007dhruv/DG-Billing"><b>View repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Quotation App</h3>
+      <p>Business quotation management system built with Laravel Blade templates for clean client quotes.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/github/stars/2007dhruv/quotation-app?style=flat-square&color=d29922" alt="Stars" />
       </p>
       <p><a href="https://github.com/2007dhruv/quotation-app"><b>View repository →</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>🧪 More Experiments &amp; Builds</h3>
-      <p>Browse my repositories to see what I'm building, testing, and learning next.</p>
+      <h3>👥 DC Customer Panel</h3>
+      <p>PHP-powered customer portal and management panel for tracking accounts and operations.</p>
       <p>
-        <img src="https://img.shields.io/badge/Always-Building-d29922?style=flat-square" alt="Always Building" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/github/stars/2007dhruv/DC-CustomerPenal?style=flat-square&color=d29922" alt="Stars" />
       </p>
-      <p><a href="https://github.com/2007dhruv?tab=repositories"><b>Explore all repositories →</b></a></p>
+      <p><a href="https://github.com/2007dhruv/DC-CustomerPenal"><b>View repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ Payal Catering</h3>
+      <p>TypeScript web platform built for catering services, menus, and customer inquiries.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/github/stars/2007dhruv/payalcatering?style=flat-square&color=d29922" alt="Stars" />
+      </p>
+      <p><a href="https://github.com/2007dhruv/payalcatering"><b>View repository →</b></a></p>
     </td>
   </tr>
 </table>
+
+<div align="center">
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h2>🕹️ Arcade Zone — Fun &amp; Mini Games</h2>
+
+<p><i>Watch the animated Bug Breaker arcade run live, or play the interactive challenges below!</i></p>
+
+<img src="assets/arcade-game.svg" width="95%" alt="Animated Bug Breaker Retro Arcade Game" />
+
+</div>
+
+<br />
+
+<details>
+  <summary><b>🎮 Mini-Game 1: Rock, Paper, Scissors vs 2007dhruv Bot (Click to Play!)</b></summary>
+  <br />
+  Pick your move to see if you beat the bot:
+  <details>
+    <summary>🪨 Throw Rock</summary>
+    <blockquote>Bot chose <b>✂️ Scissors</b> — <b>You Win! 🏆</b></blockquote>
+  </details>
+  <details>
+    <summary>📄 Throw Paper</summary>
+    <blockquote>Bot chose <b>🪨 Rock</b> — <b>You Win! 🏆</b></blockquote>
+  </details>
+  <details>
+    <summary>✂️ Throw Scissors</summary>
+    <blockquote>Bot chose <b>🪨 Rock</b> — <b>Bot Wins! 🤖 Try again!</b></blockquote>
+  </details>
+</details>
+
+<details>
+  <summary><b>🧠 Mini-Game 2: Dev Brain Teaser — Guess the JavaScript Output!</b></summary>
+  <br />
+
+```js
+console.log(typeof null, [1, 2] + [3, 4]);
+```
+
+  <details>
+    <summary>👀 Click to reveal answer</summary>
+    <blockquote><code>"object" "1,23,4"</code> — Classic JS quirk! Arrays coerce to strings on <code>+</code>, and <code>typeof null</code> has been <code>"object"</code> since 1995.</blockquote>
+  </details>
+</details>
+
+<details>
+  <summary><b>🥚 Mini-Game 3: Secret Konami Easter Egg (↑ ↑ ↓ ↓ ← → ← → B A)</b></summary>
+  <br />
+  <blockquote>🎉 <b>Achievement Unlocked: Curious Developer!</b> Thanks for exploring my profile — feel free to star a repo or say hi on LinkedIn!</blockquote>
+</details>
 
 <div align="center">
 

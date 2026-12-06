@@ -10,6 +10,9 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=2007dhruv&label=Profile+Views&style=for-the-badge&color=2ea043&labelColor=161b22" alt="Profile views" />
+  <a href="https://dhruv-gohel.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-d29922?style=for-the-badge&logo=vercel&logoColor=white&labelColor=161b22" alt="Portfolio Website" />
+  </a>
   <a href="https://www.linkedin.com/in/dhruv-gohel-610b5a351/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161b22" alt="LinkedIn" />
   </a>
@@ -79,7 +82,7 @@
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
         <img src="https://img.shields.io/badge/3D%20Web-238636?style=flat-square" alt="3D Web" />
       </p>
-      <p><a href="https://github.com/2007dhruv/portfolio-3d"><b>View repository →</b></a></p>
+      <p><a href="https://github.com/2007dhruv/portfolio-3d"><b>View repository →</b></a> &nbsp;•&nbsp; <a href="https://dhruv-gohel.vercel.app/"><b>Live Site ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏛️ PastIQ</h3>
@@ -229,6 +232,9 @@ console.log(typeof null, [1, 2] + [3, 4]);
 <h2>🤝 Let's Connect</h2>
 
 <p>
+  <a href="https://dhruv-gohel.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-dhruv--gohel.vercel.app-d29922?style=for-the-badge&logo=vercel&logoColor=white&labelColor=161b22" alt="Portfolio Website" />
+  </a>
   <a href="https://github.com/2007dhruv">
     <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-21262d?style=for-the-badge&logo=github&labelColor=161b22" alt="GitHub" />
   </a>
